@@ -1,0 +1,48 @@
+/* Shared typography for the 390px mobile design canvas. */
+:root{--type-hero:34px;--type-page:26px;--type-section:20px;--type-route:18px;--type-stop:16px;--type-body:14px;--type-caption:12px;--type-small:11px;--type-price:24px}
+body{font-size:var(--type-body);line-height:1.5}.screen .status{font-size:12px;line-height:16px}.screen .nav{font-size:14px;line-height:20px}.screen .capsule{font-size:15px;line-height:21px}.screen .back{font-size:29px;line-height:30px}
+.screen .hero h1{font-size:var(--type-hero);font-weight:600;line-height:1.25;letter-spacing:-1px}.screen .hero-copy p{font-size:12px;line-height:18px}.screen .location{font-size:11px;line-height:16px}.screen .service strong{font-size:14px;line-height:20px;font-weight:600}.screen .service small{font-size:11px;line-height:16px}.screen .services{padding-top:15px;padding-bottom:14px}.screen .section-head h2,.screen .next-section{font-size:var(--type-section);line-height:28px;font-weight:600}.screen .section-head>span{font-size:11px;line-height:16px}.screen .route-title h3,.screen .card h2,.screen .success-trip h2,.screen .booking-summary h2{font-size:var(--type-route);font-weight:600;line-height:25px;letter-spacing:-.4px}.screen .route-title{align-items:flex-start;gap:8px}.screen .route-title h3{max-width:205px}.screen .route-meta,.screen .route-line,.screen .booking-summary p,.screen .success-trip p{font-size:12px;font-weight:400;line-height:18px}.screen .route-line{margin-top:8px}.screen .route-bottom,.screen .route-bottom span,.screen .route-bottom em,.screen .tags span,.screen .badge{font-size:11px;font-weight:400;line-height:16px}.screen .route-bottom{flex-wrap:wrap;row-gap:8px}.screen .route-bottom em{margin-left:auto}.screen .tags{margin-top:10px;flex-wrap:wrap}.screen .price,.screen .detail-summary .price,.screen .kv .paid{font-size:var(--type-price);font-weight:600;line-height:30px;letter-spacing:-.5px}.screen .price small,.screen .price .unit,.screen .price-unit,.screen .kv .paid small{font-size:12px;font-weight:400;line-height:18px;letter-spacing:0}.screen .more{font-size:12px;line-height:18px}.screen .title-area .title-top,.screen .title-top{font-size:12px;line-height:18px}.screen .section-title,.screen .hero-title h1,.screen .success-top h1{font-size:var(--type-page);font-weight:600;line-height:34px;letter-spacing:-.7px}.screen .sub,.screen .title-area .sub,.screen .detail-summary .sub{font-size:12px;line-height:19px}.screen .route-tabs{font-size:14px;line-height:20px}.screen .summary-meta{font-size:12px;line-height:18px;gap:12px}.screen .day{font-size:14px;line-height:20px;padding:9px 13px}.screen .stop-top{font-size:var(--type-stop);font-weight:600;line-height:23px}.screen .stop-top small,.screen .stop-info{font-size:12px;font-weight:400;line-height:18px}.screen .stop-info{margin:7px 0 11px}.screen .form-heading,.screen .card .form-heading{font-size:var(--type-section);font-weight:600;line-height:28px;padding-top:16px;padding-bottom:11px}.screen .field-label{font-size:14px;line-height:20px;font-weight:400;margin-bottom:7px}.screen .field-value,.screen .memo{font-size:14px;line-height:21px;font-weight:400}.screen .field{padding:12px 0}.screen .field-hint{font-size:12px;line-height:18px;margin-top:6px}.screen .optional{font-size:12px;line-height:18px}.screen .note{font-size:12px;line-height:19px}.screen .note strong{font-size:14px;line-height:20px;font-weight:500}.screen .sticky-pay .small{font-size:11px;line-height:16px}.screen .sticky-pay{padding-top:12px}.screen .cta,.screen .result-actions>div{font-size:14px;font-weight:600;line-height:20px;height:46px;display:flex;align-items:center;justify-content:center;letter-spacing:0}.screen .cta{padding:0 23px}.screen .result-actions>div{padding:0 12px}.screen .bottom-nav{font-size:11px;font-weight:400;line-height:16px}.screen .success-top p{font-size:14px;line-height:22px}.screen .success-top{padding-bottom:23px}.screen .success-trip{gap:12px;padding-bottom:14px;margin-bottom:9px}.screen .kv{font-size:14px;line-height:21px;padding:8px 0;align-items:center}.screen .kv>span:first-child{font-size:12px;line-height:18px}.screen .kv strong{font-weight:500}.screen .steps-title{font-size:var(--type-section);font-weight:600;line-height:28px;margin-bottom:11px}.screen .next-step h3{font-size:14px;line-height:20px;font-weight:500}.screen .next-step p{font-size:12px;line-height:19px}.screen .step-num{font-size:11px;line-height:20px}.screen .success-content{height:auto;min-height:100%;padding-top:23px;padding-bottom:24px}.screen .result-actions{margin-top:18px}.screen .booking{min-height:0;padding-bottom:18px}.screen .itinerary{padding-bottom:12px}.screen .homebar{z-index:10}.screen .app-scroll{position:absolute;left:0;right:0;top:76px;bottom:91px;overflow:auto;overscroll-behavior:contain;scrollbar-width:none}.screen .app-scroll::-webkit-scrollbar{display:none}.screen .app-scroll.home-scroll{top:0;bottom:70px}.screen .app-scroll.list-scroll{bottom:75px}.screen .app-scroll.success-scroll{bottom:24px}.screen .page-body{padding-bottom:22px}.screen .next-section{padding-bottom:20px}.screen .booking-summary{align-items:flex-start}.screen .booking-summary .thumb{margin-top:2px}.screen .success-trip .thumb{flex-shrink:0}
+
+/* WeChat-style navigation, composed for the current 390 × 844 iPhone mockup.
+   Production mini programs must read actual status/capsule geometry at runtime. */
+.screen .status{position:relative;z-index:20;height:59px;padding:0 27px 0 30px;display:flex;align-items:center;justify-content:space-between;font-size:15px;line-height:20px;font-weight:600;box-sizing:border-box}
+.screen .status>span{display:flex;align-items:center;justify-content:center}
+.screen .status>span:first-child{width:46px}.screen .status>span:last-child{height:20px;font-size:12px}
+.screen .status>span:last-child>svg{width:66px;height:16px}
+.screen .nav{position:relative;z-index:20;height:44px;padding:0;background:#fff;color:#20372b;display:block;font-size:17px;line-height:24px;font-weight:600}
+.screen .nav .nav-title{position:absolute;left:97px;right:97px;top:0;height:44px;display:flex;align-items:center;justify-content:center;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:0}
+.screen .nav .back{position:absolute;left:8px;top:0;width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:0;line-height:0}
+.screen .nav .capsule{position:absolute;right:7px;top:6px;width:87px;height:32px;padding:0;border:1px solid #0000001c;border-radius:18px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:#1a241e;background:#ffffffb8;font-size:0;line-height:0;letter-spacing:0}
+.screen .nav .capsule>svg{width:87px;height:32px;display:block;flex-shrink:0}
+.screen .app-scroll{top:103px}.screen .app-scroll.home-scroll{top:0}
+.screen.home-screen>.status{position:absolute;top:0;left:0;right:0;background:transparent;color:#fff}
+.screen.home-screen>.nav{position:absolute;top:59px;left:0;right:0;background:transparent;color:#fff}
+.screen.home-screen .capsule{background:#ffffff16;border-color:#ffffff50;color:#fff}
+.screen.home-screen .hero-copy{top:135px}
+
+/* Consistent tab icons and a visible success action area. */
+.screen .bottom-nav{height:75px;padding:9px 0 0;display:flex;justify-content:space-around;align-items:flex-start;color:#8b978e;background:#fff;z-index:15}
+.screen .bottom-nav>div:not(.homebar){width:50%;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;line-height:16px;font-weight:400}
+.screen .bottom-nav>div>svg{width:22px;height:22px;display:block;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.screen .bottom-nav>.active{color:#2fbb5e}.screen .app-scroll.home-scroll{bottom:75px}
+.screen.success-screen{background:linear-gradient(180deg,#edf9ed 0%,#f5f7f2 48%,#f5f7f2 100%)}
+.screen.success-screen>.status,.screen.success-screen>.nav{background:transparent}
+.screen.success-screen .success-content{background:transparent;padding-top:15px;padding-bottom:16px;min-height:100%;height:auto}
+.screen.success-screen .success-top{padding-top:4px;padding-bottom:17px}
+.screen.success-screen .success-top p{margin-top:8px}
+.screen.success-screen .app-scroll.success-scroll{bottom:100px}
+.screen.success-screen>.result-actions{position:absolute;z-index:15;left:20px;right:20px;bottom:34px;margin:0;height:46px;display:flex;gap:12px;background:transparent}
+.screen.success-screen>.result-actions:before{content:"";position:absolute;z-index:-1;left:-20px;right:-20px;top:-14px;bottom:-34px;background:linear-gradient(180deg,#f5f7f200,#f5f7f2 14px);pointer-events:none}
+.screen.success-screen .result-actions>div{background:#f5f7f2}
+.screen.success-screen .result-actions>.primary{background:#38c968}
+
+.screen.success-screen .success-mark{width:48px;height:48px;margin-bottom:12px}.screen.success-screen .success-top{padding-bottom:13px}.screen.success-screen .success-card{padding:14px;margin-bottom:12px}.screen.success-screen .next-step{padding:5px 0}
+
+.screen.success-screen>.status,.screen.success-screen>.nav{background:#fff}
+
+.screen.success-screen>.homebar{z-index:30}
+
+/* Lightweight in-app navigation cues, shared by the static screens and live demo. */
+.screen .nav-chevron{display:inline-block;width:12px;height:14px;flex-shrink:0;vertical-align:-2px;fill:none;stroke:currentColor;stroke-width:1.5}
+.screen .section-head>span,.screen .section-head>button,.screen .route-bottom em,.screen .more{display:inline-flex;align-items:center;gap:5px}
+.screen .back>svg path{stroke-width:1.6}

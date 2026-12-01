@@ -1,4 +1,4 @@
-import { mkdirSync, copyFileSync } from 'node:fs';
-mkdirSync('dist', {recursive: true});
-for (const file of ['index.html', 'preview.webp']) copyFileSync(file, `dist/${file}`);
-console.log('Built portfolio image loading test.');
+import { cpSync, rmSync } from 'node:fs';
+rmSync('dist', {recursive: true, force: true});
+cpSync('public', 'dist', {recursive: true});
+console.log('Built Pan Fang portfolio.');

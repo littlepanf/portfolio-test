@@ -1,0 +1,91 @@
+html{scroll-behavior:smooth}body{background:#f5f4ef}.hero-wrap{position:relative;width:100%;overflow:hidden}.board{height:900px}.works{position:relative;max-width:1600px;min-height:830px;margin:0 auto;padding:75px 80px 38px}.works-heading{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:29px}.works-heading h2{font-size:25px;letter-spacing:1px;font-weight:400}.works-heading p{font:10px "Helvetica Neue";letter-spacing:2px;color:#899480}.project{display:grid;grid-template-columns:72px 1fr 300px 40px;align-items:center;position:relative;border-top:1px solid #cdd2c5;min-height:112px;transition:padding .3s,color .25s;outline-offset:-3px}.project:last-child{border-bottom:1px solid #cdd2c5}.number{font:11px "Helvetica Neue";color:#8a9580}.project h3{font-size:38px;font-weight:400;letter-spacing:-1px;transition:transform .3s}.type{font-size:12px;color:#7f8c77}.go{font:30px "Helvetica Neue";font-weight:200;justify-self:end}.project:hover h3,.project:focus-visible h3{transform:translateX(15px)}.project:hover,.project:focus-visible{color:#78865d}.thumb{display:none}.directory-footer{display:flex;justify-content:space-between;align-items:center;padding-top:37px;color:#8a9582;font-size:11px}.directory-footer a{color:#344334}.preview-float{position:fixed;z-index:20;width:365px;height:260px;left:0;top:0;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.94) rotate(-3deg);transition:opacity .18s,transform .25s;background:#e0e8df;padding:15px;box-shadow:0 20px 50px #1a2b2928;overflow:hidden}.preview-float.show{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-3deg)}.preview-float img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:3px}.preview-float[data-kind="2"]{background:#dce2ce}.preview-float[data-kind="2"] img{object-fit:contain}.preview-float[data-kind="1"]{background:#172638}.preview-float[data-kind="3"]{background:#f3d956}.preview-float[hidden]{display:none}@media(max-width:900px){.works{min-height:0;padding:45px 5% 30px}.project{grid-template-columns:40px 1fr 210px 26px;min-height:100px}.project h3{font-size:29px}.type{font-size:11px}}@media(hover:none),(max-width:650px){.preview-float{display:none}.project{grid-template-columns:27px 1fr 72px 20px;gap:10px;min-height:112px}.project h3{font-size:24px;letter-spacing:0}.type{grid-column:2;grid-row:2;align-self:start;margin-top:-24px;font-size:10px}.thumb{display:block;grid-column:3;grid-row:1/3;width:72px;height:58px;object-fit:cover;object-position:top}.go{grid-column:4;grid-row:1/3;font-size:22px}.number{grid-row:1/3}.project h3{align-self:center}.works-heading h2{font-size:21px}.works-heading p{font-size:8px;letter-spacing:.5px}.directory-footer{font-size:9px}.project:hover h3{transform:none}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}@media(min-width:901px){.works{max-width:none;padding:65px 5% 40px;min-height:90vh}.works-heading{margin-bottom:36px}.project{grid-template-columns:5% 1fr 24% 40px;min-height:clamp(112px,12vh,160px)}.project h3{font-size:clamp(38px,2.8vw,64px)}.type{font-size:clamp(12px,.85vw,17px)}.preview-float{width:440px;height:300px}.works-heading h2{font-size:30px}}
+/* Lift the cover's central composition while preserving navigation/footer. */
+.hero-wrap .d h1,.hero-wrap .d .role,.hero-wrap .d .bio,.hero-wrap .d .cta,.hero-wrap .d .color,.hero-wrap .d .star,.hero-wrap .d .photo,.hero-wrap .d .caption{margin-top:-32px}
+/* Consistent navigation feedback for mouse and keyboard. */
+.hero-wrap .top nav a{position:relative;cursor:pointer;transition:color .2s,transform .2s;display:inline-block}
+.hero-wrap .top nav a:hover,.hero-wrap .top nav a:focus-visible{color:#7a8761;transform:translateY(-2px)}
+.hero-wrap .top nav a:focus-visible{outline:2px solid #91a174;outline-offset:7px;border-radius:1px}
+.hero-wrap .top nav a:not(:first-child):after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .2s}
+.hero-wrap .top nav a:not(:first-child):hover:after,.hero-wrap .top nav a:not(:first-child):focus-visible:after{transform:scaleX(1)}
+
+.contact-email{display:flex;align-items:center;gap:15px;flex-wrap:wrap;font-family:"Helvetica Neue","PingFang SC",sans-serif;font-size:12px;letter-spacing:.3px;line-height:1.6;color:#596a50}.contact-email>a{font-size:12px!important;color:inherit;letter-spacing:.3px}.copy-email{font:inherit;font-size:10px;letter-spacing:0;border:0;border-bottom:1px solid #bdc7b1;background:none;padding:3px 0;color:#7b896b;cursor:pointer}.copy-email:hover,.contact-email>a:hover{color:#25332e}.copy-email:focus-visible{outline:2px solid #91a174;outline-offset:4px}.copy-status{font-size:10px;color:#7b896b}.copy-status:empty{display:none}@media(max-width:650px){.contact-email{gap:10px}.contact-email>a{font-size:11px!important}.copy-email{font-size:10px}}
+
+/* Direct name and role hierarchy, without repeated identity text. */
+.hero-wrap .d h1{font-size:132px;letter-spacing:-6px;line-height:1.12;top:253px}
+.hero-wrap .d h1 span{font-size:96px;letter-spacing:-3px;line-height:1.32;font-weight:300}
+.hero-wrap .d .bio{top:600px}
+
+/* Portfolio cover: title case, softer proportions and open spacing. */
+.hero-wrap .d h1{font-family:"Avenir Next","Helvetica Neue",sans-serif;font-size:122px;font-weight:400;letter-spacing:-5px;line-height:1.1;top:235px}
+.hero-wrap .d h1 span{font-family:inherit;font-size:136px;font-weight:400;letter-spacing:-6px;line-height:1.2}
+/* Consistent typography across the cover navigation and footer. */
+.hero-wrap .top .name,.hero-wrap .top nav a{font-size:14px;font-weight:400;letter-spacing:1px}
+.hero-wrap .d>.foot,.hero-wrap .d>.foot>span,.hero-wrap .d>.foot .contact-email,.hero-wrap .d>.foot .contact-email>a,.hero-wrap .d>.foot .copy-email,.hero-wrap .d>.foot .copy-status{font-size:12px!important;font-weight:400;letter-spacing:.5px;line-height:1.6}
+.hero-wrap .d>header .name,.hero-wrap .d>header nav a{font-size:14px;font-weight:400;letter-spacing:1px}
+.hero-wrap .d>header nav a{position:relative;display:inline-block;transition:color .2s,transform .2s}
+.hero-wrap .d>header nav a:hover,.hero-wrap .d>header nav a:focus-visible{color:#7a8761;transform:translateY(-2px)}
+.hero-wrap .d>header nav a:focus-visible{outline:2px solid #91a174;outline-offset:7px}
+
+.hero-wrap .d h1,.hero-wrap .d h1 span{font-weight:500}
+/* Tighten the title stack and the following introduction. */
+.hero-wrap .d h1{line-height:.98}
+.hero-wrap .d h1 span{line-height:1.05}
+.hero-wrap .d .bio{top:548px}
+/* Keep cover navigation and contact readable on small screens. */
+@media(max-width:650px){
+.hero-wrap{height:760px!important}
+.hero-wrap .board{position:relative;left:0;top:0;width:100%;height:760px;transform:none!important}
+.hero-wrap .d>header{left:6%;right:6%;top:29px;align-items:center}
+.hero-wrap .d>header .name,.hero-wrap .d>header nav a{font-size:12px;letter-spacing:.4px}
+.hero-wrap .d>header nav{gap:22px}
+.hero-wrap .d h1{left:6%;top:140px;font-size:64px;letter-spacing:-3px;line-height:1;margin:0}
+.hero-wrap .d h1 span{font-size:75px;letter-spacing:-4px;line-height:1.08}
+.hero-wrap .d .color{width:67%;height:235px;left:27%;top:313px;margin:0;transform:rotate(-8deg);border-radius:120px 120px 8px 8px}
+.hero-wrap .d .photo{left:auto;right:10%;top:341px;width:145px;height:172px;margin:0}
+.hero-wrap .d .star{left:31%;top:340px;font-size:51px;margin:0}
+.hero-wrap .d .caption{left:auto;right:11%;top:534px;font-size:8px;margin:0}
+.hero-wrap .d .bio{left:6%;right:6%;top:586px;font-size:13px;line-height:1.9;margin:0}
+.hero-wrap .d .cta{left:6%;top:647px;font-size:13px;margin:0;gap:30px}
+.hero-wrap .d>.foot{left:6%;right:6%;bottom:23px;gap:14px;align-items:flex-end}
+.hero-wrap .d>.foot>span{font-size:10px!important;white-space:nowrap}
+.hero-wrap .d>.foot .contact-email>a,.hero-wrap .d>.foot .copy-email{font-size:10px!important}
+.hero-wrap .d>.foot .contact-email{gap:9px;max-width:65%}
+}
+
+/* Fund case entry follows the same directory layout. */
+.preview-float[data-kind="fund"]{background:#dce6f4}
+@media(hover:none),(max-width:650px){.project[data-kind="fund"]{grid-template-rows:minmax(54px,auto) auto;row-gap:6px;min-height:130px;padding:18px 0}.project[data-kind="fund"] h3{line-height:1.4;letter-spacing:0}.project[data-kind="fund"] .type{margin-top:0;line-height:1.8;align-self:start}}
+
+/* Final directory reading scale, shared by all six entries. */
+@media(min-width:901px){.project h3{font-size:36px;line-height:1.4}.project{min-height:112px}.works{min-height:0}}
+.project h3{text-wrap:balance}
+.preview-float{width:clamp(280px,30vw,420px);height:280px}
+@media(max-width:900px){.preview-float{height:230px}}
+
+/* Keep equal outer breathing room and one clear route into the work. */
+.hero-wrap .board{height:var(--cover-height,900px)}
+.hero-wrap .d>.foot{bottom:43px;align-items:center}
+.hero-wrap .d>.foot .contact-email{gap:20px;max-width:none}
+.hero-wrap .d .cta{top:610px;margin-top:0;gap:30px}
+@media(max-width:650px){
+ .hero-wrap .board{height:760px}
+ .hero-wrap .d>.foot{bottom:29px;align-items:center}
+ .hero-wrap .d>.foot .contact-email{gap:12px;max-width:none}
+ .hero-wrap .d .cta{top:647px;gap:30px}
+}
+
+.hero-wrap .d .bio .bio-focus{display:inline-block;white-space:nowrap}
+@media(max-width:360px){.hero-wrap .d .bio{top:574px}}
+
+/* Quiet directional cues keep the project titles as the main focus. */
+.project .go{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;color:#7f8c77;font-size:20px;line-height:1;transition:color .18s,transform .18s}
+.project .go svg{display:block;width:20px;height:20px;flex:none}
+.project:hover .go,.project:focus-visible .go{color:#25332e;transform:translate(2px,-2px)}
+@media(prefers-reduced-motion:reduce){.project .go{transition:none}.project:hover .go,.project:focus-visible .go{transform:none}}
+
+/* At a 1440px viewport the cover board is scaled to 90%; 14px renders as 12.6px. */
+@media(min-width:901px){
+ .hero-wrap .d .caption{font-size:14px}
+ .hero-wrap .d>.foot,.hero-wrap .d>.foot .contact-email,.hero-wrap .d>.foot .contact-email>a,.hero-wrap .d>.foot .copy-email{font-size:14px!important}
+ .works-heading p,.number,.directory-footer{font-size:12px}
+}

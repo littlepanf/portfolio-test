@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="980" viewBox="0 0 2100 980"><rect width="100%" height="100%" fill="#111f31"/><g font-family="Hiragino Sans GB,PingFang SC,sans-serif">
+<text x="70" y="74" font-size="32" fill="#eef3fb">企策顾问 / 产品功能结构</text>
+<text x="70" y="110" font-size="18" fill="#91a7c1">业务模块归纳 · 精简展示版</text>
+<rect x="945.0" y="150" width="210" height="64" rx="32.0" fill="#235af1" stroke="#235af1"/>
+<text x="1050" y="193.0" font-size="28" fill="#eef3fb" text-anchor="middle">企策顾问</text>
+<polyline points="1050,214 1050,245 500,245 500,275" fill="none" stroke="#3e526b" stroke-width="2"/>
+<polyline points="1050,245 1490,245 1490,275" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="365.0" y="275" width="270" height="58" rx="29.0" fill="#192b41" stroke="#47617e"/>
+<text x="500" y="314.0" font-size="26" fill="#eef3fb" text-anchor="middle">企业版</text>
+<rect x="1355.0" y="275" width="270" height="58" rx="29.0" fill="#192b41" stroke="#47617e"/>
+<text x="1490" y="312.5" font-size="23" fill="#eef3fb" text-anchor="middle">机构版（含园区场景）</text>
+<text x="500" y="362" font-size="17" fill="#a5b9d1" text-anchor="middle">围绕单家企业了解政策与申报机会</text>
+<text x="1490" y="362" font-size="17" fill="#a5b9d1" text-anchor="middle">面向多家企业组织管理与服务</text>
+<polyline points="500,377 500,402" fill="none" stroke="#3e526b" stroke-width="2"/>
+<polyline points="170,402 830,402" fill="none" stroke="#3e526b" stroke-width="2"/>
+<polyline points="170,402 170,440" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="80.0" y="440" width="180" height="53" rx="26.5" fill="#192b41" stroke="#47617e"/>
+<text x="170" y="474.5" font-size="22" fill="#eef3fb" text-anchor="middle">政策查询</text>
+<polyline points="170,493 170,510 71.0,510 71.0,631" fill="none" stroke="#3e526b" stroke-width="2"/>
+<polyline points="71.0,559 80.0,559" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="80.0" y="535" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="170" y="565.0" font-size="16" fill="#bdcce0" text-anchor="middle">地区与分类筛选</text>
+<polyline points="71.0,631 80.0,631" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="80.0" y="607" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="170" y="636.5" font-size="16" fill="#bdcce0" text-anchor="middle">政策列表与详情</text>
+<polyline points="390,402 390,440" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="300.0" y="440" width="180" height="53" rx="26.5" fill="#192b41" stroke="#47617e"/>
+<text x="390" y="474.5" font-size="22" fill="#eef3fb" text-anchor="middle">申报项目</text>
+<polyline points="390,493 390,510 291.0,510 291.0,631" fill="none" stroke="#3e526b" stroke-width="2"/>
+<polyline points="291.0,559 300.0,559" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="300.0" y="535" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="390" y="564.5" font-size="16" fill="#bdcce0" text-anchor="middle">项目查询与详情</text>
+<polyline points="291.0,631 300.0,631" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="300.0" y="607" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="390" y="637.0" font-size="16" fill="#bdcce0" text-anchor="middle">历史获批 / 公示</text>
+<polyline points="610,402 610,440" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="520.0" y="440" width="180" height="53" rx="26.5" fill="#192b41" stroke="#47617e"/>
+<text x="610" y="475.0" font-size="22" fill="#eef3fb" text-anchor="middle">企业分析</text>
+<polyline points="610,493 610,510 511.0,510 511.0,703" fill="none" stroke="#3e526b" stroke-width="2"/>
+<polyline points="511.0,559 520.0,559" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="520.0" y="535" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="610" y="565.0" font-size="16" fill="#bdcce0" text-anchor="middle">奖补与资质信息</text>
+<polyline points="511.0,631 520.0,631" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="520.0" y="607" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="610" y="637.5" font-size="16" fill="#bdcce0" text-anchor="middle">企业对比</text>
+<polyline points="511.0,703 520.0,703" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="520.0" y="679" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="610" y="709.5" font-size="16" fill="#bdcce0" text-anchor="middle">全景画像</text>
+<polyline points="830,402 830,440" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="740.0" y="440" width="180" height="53" rx="26.5" fill="#192b41" stroke="#47617e"/>
+<text x="830" y="474.5" font-size="22" fill="#eef3fb" text-anchor="middle">申报规划</text>
+<polyline points="830,493 830,510 731.0,510 731.0,703" fill="none" stroke="#3e526b" stroke-width="2"/>
+<polyline points="731.0,559 740.0,559" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="740.0" y="535" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="830" y="564.5" font-size="16" fill="#bdcce0" text-anchor="middle">到期复评</text>
+<polyline points="731.0,631 740.0,631" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="740.0" y="607" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="830" y="637.0" font-size="16" fill="#bdcce0" text-anchor="middle">推荐申报</text>
+<polyline points="731.0,703 740.0,703" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="740.0" y="679" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="830" y="709.0" font-size="16" fill="#bdcce0" text-anchor="middle">持续关注</text>
+<polyline points="1490,377 1490,402" fill="none" stroke="#3e526b" stroke-width="2"/>
+<polyline points="1050,402 1930,402" fill="none" stroke="#3e526b" stroke-width="2"/>
+<polyline points="1050,402 1050,440" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="960.0" y="440" width="180" height="53" rx="26.5" fill="#192b41" stroke="#47617e"/>
+<text x="1050" y="474.5" font-size="22" fill="#eef3fb" text-anchor="middle">工作台</text>
+<polyline points="1050,493 1050,510 951.0,510 951.0,703" fill="none" stroke="#3e526b" stroke-width="2"/>
+<polyline points="951.0,559 960.0,559" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="960.0" y="535" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1050" y="564.5" font-size="16" fill="#bdcce0" text-anchor="middle">动态 / 推荐 / 提醒</text>
+<polyline points="951.0,631 960.0,631" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="960.0" y="607" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1050" y="637.5" font-size="16" fill="#bdcce0" text-anchor="middle">企业与项目视角</text>
+<polyline points="951.0,703 960.0,703" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="960.0" y="679" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1050" y="709.0" font-size="16" fill="#bdcce0" text-anchor="middle">动态分类</text>
+<polyline points="1270,402 1270,440" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1180.0" y="440" width="180" height="53" rx="26.5" fill="#192b41" stroke="#47617e"/>
+<text x="1270" y="475.0" font-size="22" fill="#eef3fb" text-anchor="middle">企业管理</text>
+<polyline points="1270,493 1270,510 1171.0,510 1171.0,775" fill="none" stroke="#3e526b" stroke-width="2"/>
+<polyline points="1171.0,559 1180.0,559" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1180.0" y="535" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1270" y="565.5" font-size="16" fill="#bdcce0" text-anchor="middle">在园 / 关注企业</text>
+<polyline points="1171.0,631 1180.0,631" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1180.0" y="607" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1270" y="637.0" font-size="16" fill="#bdcce0" text-anchor="middle">地址识别与核对</text>
+<polyline points="1171.0,703 1180.0,703" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1180.0" y="679" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1270" y="709.5" font-size="16" fill="#bdcce0" text-anchor="middle">企业导入与结果核对</text>
+<polyline points="1171.0,775 1180.0,775" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1180.0" y="751" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1270" y="781.0" font-size="16" fill="#bdcce0" text-anchor="middle">名单创建与共享</text>
+<polyline points="1490,402 1490,440" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1400.0" y="440" width="180" height="53" rx="26.5" fill="#192b41" stroke="#47617e"/>
+<text x="1490" y="474.5" font-size="22" fill="#eef3fb" text-anchor="middle">查询服务</text>
+<polyline points="1490,493 1490,510 1391.0,510 1391.0,703" fill="none" stroke="#3e526b" stroke-width="2"/>
+<polyline points="1391.0,559 1400.0,559" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1400.0" y="535" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1490" y="565.0" font-size="16" fill="#bdcce0" text-anchor="middle">查政策</text>
+<polyline points="1391.0,631 1400.0,631" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1400.0" y="607" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1490" y="637.5" font-size="16" fill="#bdcce0" text-anchor="middle">查企业</text>
+<polyline points="1391.0,703 1400.0,703" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1400.0" y="679" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1490" y="709.0" font-size="16" fill="#bdcce0" text-anchor="middle">政策图谱</text>
+<polyline points="1710,402 1710,440" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1620.0" y="440" width="180" height="53" rx="26.5" fill="#192b41" stroke="#47617e"/>
+<text x="1710" y="474.5" font-size="22" fill="#eef3fb" text-anchor="middle">资质概览</text>
+<polyline points="1710,493 1710,510 1611.0,510 1611.0,631" fill="none" stroke="#3e526b" stroke-width="2"/>
+<polyline points="1611.0,559 1620.0,559" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1620.0" y="535" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1710" y="565.0" font-size="16" fill="#bdcce0" text-anchor="middle">资质分类与数量</text>
+<polyline points="1611.0,631 1620.0,631" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1620.0" y="607" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1710" y="637.5" font-size="16" fill="#bdcce0" text-anchor="middle">关联企业查看</text>
+<polyline points="1930,402 1930,440" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1840.0" y="440" width="180" height="53" rx="26.5" fill="#192b41" stroke="#47617e"/>
+<text x="1930" y="474.5" font-size="22" fill="#eef3fb" text-anchor="middle">可申报项目</text>
+<polyline points="1930,493 1930,510 1831.0,510 1831.0,703" fill="none" stroke="#3e526b" stroke-width="2"/>
+<polyline points="1831.0,559 1840.0,559" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1840.0" y="535" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1930" y="565.5" font-size="16" fill="#bdcce0" text-anchor="middle">项目关联企业</text>
+<polyline points="1831.0,631 1840.0,631" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1840.0" y="607" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1930" y="637.0" font-size="16" fill="#bdcce0" text-anchor="middle">匹配等级与匹配度</text>
+<polyline points="1831.0,703 1840.0,703" fill="none" stroke="#3e526b" stroke-width="2"/>
+<rect x="1840.0" y="679" width="180" height="48" rx="24.0" fill="#142338" stroke="#30445e"/>
+<text x="1930" y="709.5" font-size="16" fill="#bdcce0" text-anchor="middle">企业归属信息</text>
+<polyline points="940,395 940,845" fill="none" stroke="#304157" stroke-width="1"/>
+<text x="80" y="907" font-size="19" fill="#a5b9d1">按现有设计页面的业务能力归类，不是完整线上导航树</text>
+</g></svg>

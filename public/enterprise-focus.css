@@ -1,0 +1,48 @@
+/* Keep the recommendation/check/update task ahead of supporting capabilities. */
+#enterprise>.section-title{margin-bottom:28px}
+#enterprise>.section-title.reveal,.ep-support-compact>.section-title.reveal,.ep-compare-compact>.section-title.reveal{opacity:1;transform:none}
+#enterprise>.section-title h2{font-size:clamp(32px,3.4vw,50px);line-height:1.35}
+#enterprise #enterprise-entry{margin-top:28px;padding-top:22px}
+#enterprise .ep-entry-image img{aspect-ratio:3024/755;object-fit:cover;object-position:top}
+#enterprise .ep-entry-note h4{font-size:20px;margin:12px 0;line-height:1.5}
+#enterprise #enterprise-planning{margin-top:36px}
+#enterprise .ep-tabs strong{font-size:20px}
+#enterprise .ep-caption{padding-top:18px;padding-bottom:0}
+#enterprise-policy-map.ep-support-compact,#enterprise-compare.ep-compare-compact{padding-top:60px;padding-bottom:48px}
+.ep-support-compact>.section-title,.ep-compare-compact>.section-title{margin:28px 0}
+#enterprise-policy-map.ep-support-compact>.section-title h2,#enterprise-compare.ep-compare-compact>.section-title h2{font-size:clamp(27px,2.5vw,36px);line-height:1.4}
+.ep-support-cards{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5%}
+.ep-support-cards>article{min-width:0}
+.ep-support-heading{margin-bottom:16px;min-width:0}
+.ep-support-heading h3{font-size:18px;font-weight:550;line-height:1.6;color:#233d4e;margin:10px 0 8px}
+.ep-support-heading p{font-size:13px;line-height:1.9;color:#61736e;margin:0}
+.ep-support-cards #enterprise-profile{display:block;margin:0;padding:0;border:0}
+.ep-support-cards #enterprise-profile h3{font-size:18px;font-weight:550;line-height:1.6;margin:10px 0 8px;letter-spacing:0;color:#233d4e}
+.ep-support-cards figure,.ep-compare-brief figure{margin:0;min-width:0}
+.ep-support-cards .image-button,.ep-compare-brief .image-button{border:1px solid #cbd6dd;border-radius:8px;overflow:hidden;background:#fff}
+.ep-support-cards img,.ep-compare-brief img{display:block;width:100%;height:auto;max-width:100%}
+.ep-support-cards figcaption{font-size:11px;line-height:1.8;color:#6e817a;margin-top:12px}
+.ep-compare-brief{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:5%;align-items:start}
+.ep-compare-mobile-brief{min-width:0}
+.ep-compare-mobile-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:440px;margin:auto}
+.ep-compare-mobile-step{display:block;font-size:11px;line-height:1.8;color:#617d90;margin-bottom:10px}
+.ep-compare-mobile-pair figcaption{font-size:11px;line-height:1.8;color:#718797;margin-top:10px}
+#enterprise-compare.ep-compare-compact .ep-compare-example{font-size:11px;line-height:1.8;color:#718797;margin-top:20px;padding-top:16px}
+@media(max-width:1000px){.ep-support-heading h3,.ep-support-cards #enterprise-profile h3{font-size:17px}.ep-compare-brief{gap:5%}}
+@media(max-width:700px){
+ #enterprise>.section-title h2{font-size:29px}
+ #enterprise .ep-entry-image img{aspect-ratio:3024/1000}
+ #enterprise #enterprise-planning{margin-top:28px}
+ #enterprise .ep-tabs strong{font-size:16px}
+ #enterprise-policy-map.ep-support-compact,#enterprise-compare.ep-compare-compact{padding-top:44px;padding-bottom:40px}
+ #enterprise-policy-map.ep-support-compact>.section-title h2,#enterprise-compare.ep-compare-compact>.section-title h2{font-size:26px;letter-spacing:-.6px}
+ .ep-support-cards,.ep-compare-brief{grid-template-columns:1fr;gap:28px}
+ .ep-support-heading h3,.ep-support-cards #enterprise-profile h3{font-size:17px}
+ .ep-support-cards .ep-support-heading{margin-bottom:14px}
+ .ep-compare-mobile-pair{max-width:440px;gap:16px}
+}
+
+@media(max-width:360px){.ep-compare-mobile-pair{gap:12px}}
+
+/* Parallel planning categories have no step numbers. */
+#enterprise [data-enterprise-plan] small{margin-left:0}

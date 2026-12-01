@@ -1,0 +1,27 @@
+/* Scoped mobile calendar tokens keep other portfolio and product screens unchanged. */
+dialog.calendar-dialog{max-height:90dvh}
+.calendar-dialog .sheet-content{padding:23px 20px 24px}
+.calendar-dialog .sheet-content h2{font-size:21px;line-height:30px;margin-bottom:8px}
+.mobile-date-calendar{--van-calendar-background:#fff;--van-calendar-weekdays-height:34px;--van-calendar-weekdays-font-size:12px;--van-calendar-day-font-size:16px;--van-calendar-month-title-font-size:16px;--van-calendar-header-subtitle-font-size:16px;--van-calendar-header-title-height:44px;--van-calendar-day-disabled-color:#c5ccc0;--van-calendar-selected-day-background:var(--calendar-accent);--van-calendar-selected-day-color:#fff;--van-calendar-header-box-shadow:none;font-family:"PingFang SC",sans-serif;color:#263b2b}
+.calendar-dialog .mobile-date-calendar__instruction{font-size:12px;line-height:20px;color:#7e9073;margin:0 0 12px}
+.mobile-date-calendar .van-calendar{height:min(500px,calc(90dvh - 124px));min-height:310px}
+.mobile-date-calendar .van-calendar__header{box-shadow:none}
+.mobile-date-calendar .van-calendar__header-subtitle{height:45px;font-size:16px;font-weight:600;color:#263b2b;border-bottom:1px solid #edf1e8;margin-bottom:7px}
+.mobile-date-calendar .van-calendar__header-subtitle .van-calendar__header-subtitle-text{font-weight:600}
+.mobile-date-calendar .van-calendar__header-action{min-width:38px;height:38px;display:flex;align-items:center;justify-content:center;color:#58794c}
+.mobile-date-calendar .van-calendar__weekdays{color:#85977b}
+.mobile-date-calendar .van-calendar__body{scrollbar-width:thin;scrollbar-color:#dce7d5 transparent}
+.mobile-date-calendar .van-calendar__month-title{display:none}
+.mobile-date-calendar .van-calendar__day{border-radius:8px}
+.mobile-date-calendar .van-calendar__day .van-calendar__selected-day{border-radius:8px}
+.mobile-date-calendar .van-calendar__bottom-info{font-size:10px;line-height:15px;bottom:2px}
+.mobile-date-calendar .mobile-date-calendar__end,.mobile-date-calendar .mobile-date-calendar__middle{background:#edf7e7;color:#408346}
+.mobile-date-calendar .van-calendar__footer{padding:12px 0 0;border-top:1px solid #edf1e8}
+.calendar-dialog .mobile-date-calendar__selection{font-size:12px;line-height:20px;color:#658457;margin:0 0 12px;text-align:center;min-height:20px}
+.mobile-date-calendar .mobile-date-calendar__confirm{height:46px;font-size:14px;line-height:20px;font-weight:600;border-radius:24px}
+.mobile-date-calendar .van-button--disabled{opacity:.45}
+.mobile-date-calendar :focus-visible{outline:2px solid #287d40;outline-offset:2px}
+@media(max-width:350px){.calendar-dialog .sheet-content{padding-left:16px;padding-right:16px}.calendar-dialog .sheet-content h2{font-size:20px}.mobile-date-calendar{--van-calendar-day-font-size:15px}}
+@media(max-height:620px){.calendar-dialog .sheet-content{padding-top:16px;padding-bottom:16px}.calendar-dialog .mobile-date-calendar__instruction{margin-bottom:4px}.mobile-date-calendar .van-calendar{min-height:260px;height:calc(90dvh - 110px)}}
+
+.mobile-date-calendar .mobile-date-calendar__month-control{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border:0;padding:0;background:transparent;color:inherit}.mobile-date-calendar .mobile-date-calendar__month-control:disabled{cursor:default;opacity:.4}

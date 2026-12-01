@@ -1,0 +1,83 @@
+/* Shared reading layers; original product screens and presentation artwork retain their own styling. */
+body[data-portfolio-case]{--pf-body:14px;--pf-caption:12px;--pf-note:#68766d;--pf-edge:5%}
+body[data-portfolio-case] .pf-heading-label>.pf-back{font-size:12px;font-weight:400;letter-spacing:0}
+body[data-portfolio-case]>.nav,body[data-portfolio-case]>.gallery-nav,body[data-portfolio-case]>.personal-nav,body[data-portfolio-case]>.case-nav{padding-left:var(--pf-edge);padding-right:var(--pf-edge)}
+body[data-portfolio-case] .nav-links a,body[data-portfolio-case] .gallery-nav nav a,body[data-portfolio-case] .case-nav a,body[data-portfolio-case] .cend-nav a,body[data-portfolio-case] .personal-nav>div:last-child>a{font-size:12px;font-weight:400;line-height:1.6}
+body[data-portfolio-case] .pf-end{padding-left:var(--pf-edge);padding-right:var(--pf-edge)}
+body[data-portfolio-case] .pf-route strong,body[data-portfolio-case] .pf-route .pf-fund-route strong{font-size:26px;line-height:1.4;font-weight:500;letter-spacing:-.5px}
+body[data-portfolio-case] .pf-route small,body[data-portfolio-case] .pf-route .pf-all{font-size:12px}
+body[data-portfolio-case] .pf-route a{white-space:normal;min-width:0}
+body[data-portfolio-case] .pf-route a>div{min-width:0}
+body[data-portfolio-case] .pf-route a>span{flex-shrink:0}
+
+/* Main case: reduce oversized editorial headings, keeping feature and card titles distinct. */
+body[data-portfolio-case="qice"]>main>.hero,body[data-portfolio-case="qice"]>main>.section{padding-left:var(--pf-edge);padding-right:var(--pf-edge)}
+body[data-portfolio-case="qice"] .hero-heading h1{font-size:clamp(58px,5.6vw,84px);line-height:1.16}
+body[data-portfolio-case="qice"] .section-title h2,body[data-portfolio-case="qice"] #institution .institution-heading h2{font-size:44px;line-height:1.35;letter-spacing:-1.5px;text-wrap:balance}
+body[data-portfolio-case="qice"] .inst-opening-title{font-size:42px;line-height:1.4;text-wrap:balance}
+body[data-portfolio-case="qice"] figcaption{font-size:var(--pf-caption);line-height:1.85}
+body[data-portfolio-case="qice"] .section-index{font-size:12px;line-height:1.7}
+body[data-portfolio-case="qice"] .ep-subheading h3{font-size:28px;line-height:1.5;text-wrap:balance}
+
+/* Short fund case: clarify illustration data and keep the stage overview visibly static. */
+body[data-portfolio-case="fund"] .caption{flex-wrap:wrap;gap:5px 22px}
+body[data-portfolio-case="fund"] .data-note{color:#78857c;font-size:12px;white-space:nowrap}
+body[data-portfolio-case="fund"] .phases{border:0;border-radius:0;background:transparent;gap:20px}
+body[data-portfolio-case="fund"] .phase{padding:12px 0;border:0;justify-content:flex-start;gap:10px;color:#64756b;font-size:14px}
+body[data-portfolio-case="fund"] .phase:first-child{background:transparent;color:#64756b;font-weight:400}
+body[data-portfolio-case="fund"] .phase small,body[data-portfolio-case="fund"] .phase:first-child small{font-size:11px;color:#87968c}
+body[data-portfolio-case="fund"] .phase:not(:last-child)::after{content:"→";margin-left:auto;color:#99aaa1;font-size:17px}
+
+body[data-portfolio-case="dashboard"] .project-section{padding-left:var(--pf-edge);padding-right:var(--pf-edge)}
+body[data-portfolio-case="dashboard"] figcaption{font-size:var(--pf-caption);line-height:1.85}
+body[data-portfolio-case="dashboard"] .design-notes p{font-size:13px;line-height:1.9}
+body[data-portfolio-case="dashboard"] h1,body[data-portfolio-case="dashboard"] h2{text-wrap:balance}
+
+/* Consumer case captions and supporting copy need the same reading weight as the management cases. */
+body[data-portfolio-case="consumer"] .cend-main{padding-left:var(--pf-edge);padding-right:var(--pf-edge)}
+body[data-portfolio-case="consumer"] .opening-description p,body[data-portfolio-case="consumer"] .booking-heading p{font-size:14px;line-height:1.9;color:#64765c}
+body[data-portfolio-case="consumer"] .screen-card figcaption{font-size:12px;line-height:1.8;color:#667b5f}
+body[data-portfolio-case="consumer"] .screen-card figcaption small{font-size:10px}
+
+body[data-portfolio-case="brand"] .heading h2{text-wrap:balance}
+body[data-portfolio-case="brand"] .real-copy p{font-size:14px;line-height:1.9;color:#677160}
+body[data-portfolio-case="brand"] #brand .intro p,body[data-portfolio-case="brand"] #brand .detail-copy p{font-size:14px;line-height:1.9;color:#796c62}
+body[data-portfolio-case="brand"] #event .intro p,body[data-portfolio-case="brand"] #event .under p{font-size:14px;line-height:1.9;color:#6a7386}
+body[data-portfolio-case="brand"] #brand figcaption,body[data-portfolio-case="brand"] #event figcaption{font-size:12px;line-height:1.8}
+
+body[data-portfolio-case="personal"] .personal-illustration .intro p,body[data-portfolio-case="personal"] .personal-illustration .market-copy p{color:#687563}
+body[data-portfolio-case="personal"] .personal-illustration figcaption{font-size:13px;line-height:1.8;color:#74806d}
+
+@media(max-width:760px){
+ body[data-portfolio-case]{--pf-body:13px;--pf-caption:11px}
+ body[data-portfolio-case] .pf-heading-label>.pf-back{font-size:11px}
+ body[data-portfolio-case] .pf-route strong,body[data-portfolio-case] .pf-route .pf-fund-route strong{font-size:17px;line-height:1.45;letter-spacing:0}
+ body[data-portfolio-case] .pf-route small,body[data-portfolio-case] .pf-route .pf-all{font-size:10px}
+ body[data-portfolio-case="qice"]>.nav{height:auto;min-height:76px;flex-wrap:wrap;gap:12px;padding-top:14px;padding-bottom:14px}
+ body[data-portfolio-case="qice"]>.nav>.pf-heading-label{width:100%;flex-wrap:nowrap;gap:18px}
+ body[data-portfolio-case="qice"]>.nav .nav-label{display:none}
+ body[data-portfolio-case="qice"]>.nav .nav-links{display:flex;gap:14px;overflow-x:auto;max-width:100%;width:100%;margin:0;padding-bottom:3px;scrollbar-width:thin}
+ body[data-portfolio-case="qice"]>.nav .nav-links a{font-size:11px;flex-shrink:0}
+ body[data-portfolio-case="qice"] .hero-heading h1{font-size:46px}
+ body[data-portfolio-case="qice"] .section-title h2,body[data-portfolio-case="qice"] #institution .institution-heading h2,body[data-portfolio-case="qice"] .inst-opening-title{font-size:30px;line-height:1.45;letter-spacing:-.75px}
+ body[data-portfolio-case="qice"] .ep-subheading h3{font-size:24px;line-height:1.5}
+ body[data-portfolio-case="qice"] .section-index{font-size:10px}
+ body[data-portfolio-case="fund"] .data-note{font-size:11px}
+ body[data-portfolio-case="fund"] .phases{display:flex;flex-wrap:wrap;gap:8px 20px;overflow:visible}
+ body[data-portfolio-case="fund"] .phase{flex:0 1 auto;min-width:0;padding:5px 0;font-size:13px;gap:8px;white-space:nowrap}
+ body[data-portfolio-case="fund"] .phase:not(:last-child)::after{margin-left:8px}
+ body[data-portfolio-case="dashboard"] .design-notes p{font-size:12px}
+ body[data-portfolio-case="consumer"] .cend-main>.top{flex-wrap:wrap;gap:14px;align-items:center}
+ body[data-portfolio-case="consumer"] .opening-description p,body[data-portfolio-case="consumer"] .booking-heading p{font-size:13px}
+ body[data-portfolio-case="consumer"] .screen-card figcaption{font-size:11px}
+ body[data-portfolio-case="brand"] .hero>.top{flex-wrap:wrap;gap:14px;align-items:center}
+ body[data-portfolio-case="brand"] #brand .intro p,body[data-portfolio-case="brand"] #brand .detail-copy p,body[data-portfolio-case="brand"] #event .intro p,body[data-portfolio-case="brand"] #event .under p,body[data-portfolio-case="brand"] .real-copy p{font-size:13px}
+ body[data-portfolio-case="brand"] #brand figcaption,body[data-portfolio-case="brand"] #event figcaption{font-size:11px}
+ body[data-portfolio-case="personal"] .personal-photo .board figcaption,body[data-portfolio-case="personal"] .personal-illustration figcaption{font-size:11px;line-height:1.8}
+}
+
+/* Keep three device previews inside their tracks on tablet-sized windows. */
+@media(min-width:651px) and (max-width:1100px){
+ body[data-portfolio-case="consumer"] .opening-screens{grid-template-columns:repeat(3,minmax(0,1fr))}
+ body[data-portfolio-case="consumer"] .opening-screens .screen-card{max-width:100%}
+}

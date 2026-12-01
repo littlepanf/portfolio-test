@@ -1,0 +1,33 @@
+/* Element Plus foundations, customized for AI企策 (2026-11-26).
+   Reference: https://element-plus.org/zh-CN/component/typography.html
+   Reference: https://github.com/element-plus/element-plus/blob/dev/packages/theme-chalk/src/common/var.scss
+   Brand blue, robot asset, conversation surfaces and PC sidebar follow the
+   existing product. Compact spacing and darker status text are project choices.
+   This is a visual specification; the buildless prototype does not load Vue. */
+:root{
+  --qice-primary:#005bff;
+  --qice-primary-hover:#2d78ff;
+  --qice-text:#303133;
+  --qice-text-secondary:#606266;
+  --qice-text-tertiary:#909399;
+  --qice-control-border:#dcdfe6;
+  --qice-border:#e4e7ed;
+  --qice-border-light:#ebeef5;
+  --qice-canvas:#f4f5f9;
+  --qice-surface:#fff;
+  --qice-nav-active:#eef1f6;
+  --qice-question:#e3edff;
+  --qice-primary-soft:#e6efff;
+  --qice-font-body:14px;
+  --qice-font-caption:12px;
+  --qice-font-section:14px;
+  --qice-font-headline:18px;
+  --qice-pc-sidebar:260px;
+  --qice-radius-button:4px;
+  --qice-radius-surface:12px;
+  --qice-control-height:32px;
+  --qice-navigation-height:40px;
+  --qice-status-open:#237147;
+  --qice-status-warning:#8a5b0c;
+  --qice-space-unit:4px;
+}

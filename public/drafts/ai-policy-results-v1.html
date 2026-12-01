@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI企策 · 政策问答交互原型</title>
+  <meta name="description" content="AI企策政策问答交互原型：优先展示申报期内的项目，支持核对本批次时间依据与申报条件。全部政策及日期均为演示数据。">
+  <link rel="stylesheet" href="ai-policy-design-tokens.css?v=20261126-priority-v8">
+  <link rel="stylesheet" href="ai-policy-results-v1.css?v=20261126-priority-v8">
+</head>
+<body>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 1-8 8H5l-3 3v-9a9 9 0 0 1 18-2Z"/><path d="M7 10h8M7 14h5"/></symbol>
+    <symbol id="i-document" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8Z"/><path d="M14 3v5h5M8 12h8M8 16h6"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h7l2 3h9v11H3ZM3 6V4h7l2 2h8v3"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M5 21V3h14v18M2 21h20M9 7h1m4 0h1m-6 4h1m4 0h1M9 21v-6h6v6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6M8 12h13"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m3 11 18-8-8 18-2-8-8-2ZM11 13 21 3"/></symbol>
+  </svg>
+
+  <div class="draft-bar">
+    <div><span class="draft-tag">交互原型</span><span>政策、日期与条件均为示例</span></div>
+    <a href="../qice.html#enterprise-ai-review">返回案例复盘 ↗</a>
+  </div>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="AI企策侧栏">
+      <a class="brand" href="../qice.html#enterprise"><img src="../assets/qice-logo.webp" alt=""><span>企策顾问</span></a>
+      <button class="new-chat" type="button" data-explain="本稿聚焦回答结果，暂不展示新建对话页面。"><svg class="icon"><use href="#i-plus"/></svg>新建对话</button>
+      <nav class="main-nav" aria-label="服务入口">
+        <a class="active" href="#results" aria-current="page"><svg class="icon"><use href="#i-chat"/></svg>AI企策</a>
+        <button type="button" data-explain="政策文件库入口沿用原产品，本稿聚焦AI问答结果。"><svg class="icon"><use href="#i-document"/></svg>政策文件库</button>
+        <button type="button" data-explain="申报项目库入口沿用原产品，本稿聚焦AI问答结果。"><svg class="icon"><use href="#i-folder"/></svg>申报项目库</button>
+        <button type="button" data-explain="奖补企业库入口沿用原产品，本稿聚焦AI问答结果。"><svg class="icon"><use href="#i-building"/></svg>奖补企业库</button>
+      </nav>
+      <div class="conversation-label">本次对话</div>
+      <a class="conversation" href="#results"><svg class="icon"><use href="#i-chat"/></svg><span>软件企业研发扶持政策</span></a>
+      <div class="sidebar-bottom"><span class="avatar">企</span><div><strong>示例账户</strong><span>企业服务 · 政策问询</span></div></div>
+    </aside>
+
+    <main class="workspace">
+      <header class="workspace-header">
+        <div class="workspace-title"><img class="mobile-logo" src="../assets/qice-logo.webp" alt=""><strong>AI企策</strong><span class="header-divider"></span><span>政策问询</span></div>
+      </header>
+      <div class="conversation-body">
+        <div class="user-question"><span class="question-label">继续追问</span><p>我们是杭州市西湖区的软件企业。你提到的研发项目中，哪些现在可以申报？请附上时间和政策依据。</p></div>
+
+        <section class="answer" id="results" aria-labelledby="answer-title">
+          <div class="answer-overview">
+            <div class="answer-heading">
+              <img class="ai-avatar" src="../assets/qice-ai-avatar.svg" width="36" height="36" alt="AI企策">
+              <div class="answer-heading-copy">
+                <h1 id="answer-title"><span class="headline-count">1 项</span>仍在申报期</h1>
+                <p class="answer-summary">是否适合申报，还需核对企业条件。</p>
+                <div class="query-context"><span>查询范围：<strong>西湖区 · 软件企业</strong></span><span>判断时间：<time datetime="2026-11-25">2026.11.25</time></span></div>
+              </div>
+            </div>
+            <div class="filter-row" role="group" aria-label="按申报时间状态筛选">
+              <button class="filter active" type="button" data-filter="open" aria-pressed="true">申报期内<span>1</span></button>
+              <button class="filter" type="button" data-filter="closed" aria-pressed="false">已截止<span>1</span></button>
+              <button class="filter" type="button" data-filter="unknown" aria-pressed="false">时间待核实<span>1</span></button>
+              <button class="filter" type="button" data-filter="all" aria-pressed="false">全部<span>3</span></button>
+            </div>
+          </div>
+
+          <div class="policy-list" id="policy-list" aria-label="政策结果"></div>
+          <p class="filter-feedback sr-only" aria-live="polite" id="filter-feedback"></p>
+        </section>
+
+        <form class="composer" id="composer">
+          <label class="sr-only" for="followup">继续提问</label><textarea id="followup" rows="1" placeholder="继续提问，或补充企业情况" maxlength="500"></textarea>
+          <button class="send-button" type="submit" aria-label="发送示例提问"><svg class="icon"><use href="#i-send"/></svg></button>
+        </form>
+        <p class="draft-footnote">交互示例 · 未接入真实政策、企业数据或模型</p>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="evidence-dialog" aria-labelledby="evidence-title">
+    <header class="dialog-heading"><div><span id="evidence-kind">申报时间依据</span><h2 id="evidence-title"></h2></div><button class="icon-button" id="close-evidence" type="button" aria-label="关闭依据"><svg class="icon"><use href="#i-close"/></svg></button></header>
+    <div class="dialog-body" id="evidence-body"></div>
+    <footer class="dialog-footer"><span>通知与条款均为设计示例</span><button type="button" class="secondary-button" id="return-results">返回结果</button></footer>
+  </dialog>
+  <div id="draft-message" class="draft-message" role="status" hidden></div>
+  <script src="ai-policy-data-v1.js?v=20261126-priority-v8"></script>
+  <script src="ai-policy-results-v1.js?v=20261130-reviewed"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>乐程旅游 · 预订流程体验</title>
+ <link rel="stylesheet" href="lecheng-demo/host.css?v=20261130-selection">
+</head>
+<body>
+ <header class="demo-nav"><a href="c-end.html#top">← 返回案例</a><span>乐程旅游 <small>交互演示</small></span><button type="button" id="reset">重置演示</button></header>
+ <main class="demo-layout">
+  <section class="demo-intro" aria-labelledby="demo-title">
+   <p class="eyebrow">LECHENG TRAVEL / INTERACTIVE DEMO</p>
+   <h1 id="demo-title">选一程，<br>走进山野。</h1>
+   <p class="description">从选择路线到查看订单，<br>体验一段完整的包车预订流程。</p>
+   <ol class="flow" aria-label="预订流程进度">
+    <li data-stage="discover" aria-current="step"><span>01</span><div>选择路线<small>浏览目的地与出行路线</small></div></li>
+    <li data-stage="detail"><span>02</span><div>了解行程<small>核对景点、天数与包车费用</small></div></li>
+    <li data-stage="booking"><span>03</span><div>填写信息<small>安排出发日期与接送地点</small></div></li>
+    <li data-stage="complete"><span>04</span><div>查看订单<small>完成预订，确认后续安排</small></div></li>
+   </ol>
+   <p class="demo-note">路线与费用为展示示例 · 支付为模拟</p>
+  </section>
+  <div class="phone-slot"><div class="phone-frame"><div class="island" aria-hidden="true"></div><iframe id="travel-app" title="乐程旅游可操作预订演示" src="lecheng-demo/app.html" allow="clipboard-write"></iframe></div></div>
+ </main>
+ <script src="lecheng-demo/host.js?v=20261130-selection"></script>
+</body></html>

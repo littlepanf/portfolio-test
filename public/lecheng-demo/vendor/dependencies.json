@@ -1,0 +1,23 @@
+[
+  {
+    "name": "vue",
+    "version": "3.5.46",
+    "license": "MIT",
+    "source": {
+      "url": "git+https://github.com/vuejs/core.git",
+      "type": "git"
+    },
+    "integrity": "sha512-0kW5CgfjMPBqmH158049SaE1muufp+K/ZyrwvSEwrwYky6QB7zL2y8kXfruneKb9O12eh0xAJL6CVSpzb9o0Kg=="
+  },
+  {
+    "name": "vant",
+    "version": "4.10.2",
+    "license": "MIT",
+    "source": {
+      "url": "git+https://github.com/vant-ui/vant.git",
+      "type": "git",
+      "directory": "packages/vant"
+    },
+    "integrity": "sha512-7lm1KtFub11ozleFqQ6rL8oa3Z8i33G3IUEuJGWBXlQwPTRfu8BYWGGZ/GhA5QdWhERp5mtBq6TjpYEmLcwwow=="
+  }
+]

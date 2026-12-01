@@ -1,0 +1,165 @@
+/* Approved institution narrative; isolated from the enterprise chapters. */
+.inst-approved-page{background:#f6f7f3;color:#192c30;scroll-margin-top:84px;padding:80px 6%}
+.inst-approved-page *{box-sizing:border-box}
+.inst-approved-page .section-index{margin-bottom:42px}
+.inst-approved-page p{font-size:16px;line-height:1.9;color:#6b7c81;margin:0}
+.inst-approved-page .intro{display:flex;justify-content:space-between;align-items:end;gap:45px;margin-bottom:40px}
+.inst-approved-page .inst-opening-title{font-size:clamp(32px,3.5vw,56px);line-height:1.3;letter-spacing:-1.5px;font-weight:600;margin:0}
+.inst-approved-page .intro>p{width:32%;flex-shrink:0}
+.inst-approved-page .overview,.inst-approved-page .management-overview{display:grid;grid-template-columns:minmax(0,2.8fr) minmax(240px,1fr);gap:4%;align-items:center}
+.inst-approved-page .overview img,.inst-approved-page .management-overview img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 18px 40px #16334e12}
+.inst-approved-page .note{padding:22px 0;border-top:1px solid #d1d9d8}
+.inst-approved-page .small,.inst-approved-page .note>span{font-size:12px;color:#718da5;letter-spacing:.2px}
+.inst-approved-page .note h3{font-size:clamp(18px,1.5vw,24px);line-height:1.5;font-weight:550;margin:13px 0 10px}
+.inst-approved-page .note p{font-size:14px}
+.inst-approved-page .chapter{margin-top:70px;border-top:1px solid #cad3d2;padding-top:38px;scroll-margin-top:100px}
+.inst-approved-page .chapter h2{font-size:clamp(27px,2.5vw,39px);line-height:1.4;letter-spacing:-1px;margin:15px 0 0;font-weight:600}
+.inst-approved-page .dynamic{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(230px,1fr);gap:4%;align-items:center;margin-top:35px}
+.inst-approved-page .crop{height:auto;aspect-ratio:950/760;overflow:hidden;position:relative;border-radius:10px;box-shadow:0 18px 40px #16334e12;background:#fff}
+.inst-approved-page .crop img{width:195.79%;max-width:none;position:absolute;left:-24.32%;top:-71.05%;height:auto}
+.inst-approved-page .dimension-pin{position:absolute;left:1.05%;z-index:2;font-size:12px;line-height:1.4;color:#1665df;background:#eef4ff;padding:7px 10px;border:1px solid #c1d4f1;border-radius:5px;pointer-events:none}
+.inst-approved-page .dim-company{top:24.6%}.inst-approved-page .dim-project{top:72.1%}
+.inst-approved-page .caption{font-size:11px;color:#829196;margin-top:15px;line-height:1.8}
+.inst-approved-page .follow h3{font-size:clamp(22px,1.9vw,29px);line-height:1.5;margin:15px 0 22px;font-weight:550}
+.inst-approved-page .perspectives{display:grid;grid-template-columns:1fr 1fr;gap:65px;margin:30px 0 40px}
+.inst-approved-page .perspectives h3{font-size:23px;line-height:1.5;font-weight:550;margin:12px 0}
+.inst-approved-page .perspectives p{font-size:15px}
+.inst-approved-page .icon-section{display:grid;grid-template-columns:1fr minmax(0,1.5fr);gap:5%;align-items:center;margin:42px 0 15px;padding:30px 0;border-top:1px solid #d1d9d8;border-bottom:1px solid #d1d9d8}
+.inst-approved-page .icon-section img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 18px 40px #16334e12}
+.inst-approved-page .icon-section h3{font-size:28px;line-height:1.5;font-weight:550;margin:14px 0 20px}
+.inst-approved-page .reminder-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,1fr);gap:5%;align-items:start;margin-top:38px}
+.inst-approved-page .reminder-shot{position:relative;aspect-ratio:900/1000;overflow:hidden;border-radius:10px;box-shadow:0 18px 40px #16334e12;background:#fff}
+.inst-approved-page .reminder-shot img{position:absolute;display:block;width:194.22%;max-width:none;left:-24.22%;top:-47.5%;height:auto}
+.inst-approved-page .reminder-copy{padding-top:25px}
+.inst-approved-page .reminder-copy .note h3{font-size:23px}
+.inst-approved-page .mobile-comparison{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7%;max-width:1220px;margin:40px auto 0;padding:0 12px}
+.inst-approved-page .mobile-comparison figure{margin:0;min-width:0}
+.inst-approved-page .mobile-heading{display:flex;gap:12px;align-items:center;margin-bottom:25px;border-top:1px solid #cad3d2;padding-top:17px}
+.inst-approved-page .mobile-heading span{font-size:12px;color:#718da5}
+.inst-approved-page .mobile-heading strong{font-size:20px;line-height:1.5;font-weight:550}
+.inst-approved-page .mobile-window{aspect-ratio:390/844;position:relative;overflow:hidden;border-radius:clamp(24px,3vw,46px);border:9px solid #111316;background:#fff;box-shadow:0 0 0 2px #dce0e4,0 0 0 4px #8b949e,0 0 0 6px #edf0f3,0 22px 42px #16334e20;isolation:isolate}
+.inst-approved-page .mobile-window:before{content:"";position:absolute;top:12px;left:50%;transform:translateX(-50%);width:29%;height:clamp(15px,1.5vw,24px);border-radius:22px;background:#07090b;z-index:3;box-shadow:inset -5px 0 6px #192334;pointer-events:none}
+.inst-approved-page .mobile-window:after{content:"";position:absolute;bottom:9px;left:50%;transform:translateX(-50%);width:34%;height:4px;border-radius:5px;background:#111316;z-index:4;pointer-events:none}
+.inst-approved-page .screen-bottom{position:absolute;bottom:0;left:0;width:100%;height:27px;background:#fff;z-index:2;pointer-events:none}
+.inst-approved-page .mobile-window img{position:absolute;top:0;left:0;width:100%;height:auto}
+.inst-approved-page .mobile-window>.image-button,.inst-approved-page .crop>.image-button,.inst-approved-page .reminder-shot>.image-button{height:100%;border-radius:inherit}
+.inst-approved-page .mobile-comparison figcaption{font-size:14px;line-height:1.9;color:#6b7c81;margin-top:31px}
+.inst-approved-page .step{display:grid;grid-template-columns:minmax(220px,25%) minmax(0,1fr);gap:25px 7%;align-items:center;margin-top:44px;padding:30px 0 44px;border-bottom:1px solid #d1d9d8}
+.inst-approved-page .step-heading{grid-column:1/-1;display:flex;align-items:baseline;gap:35px}
+.inst-approved-page .step-heading>.small{width:160px;flex-shrink:0;font-size:13px}
+.inst-approved-page .step .step-heading h3{font-size:clamp(23px,2.1vw,30px);line-height:1.5;letter-spacing:-.7px;white-space:nowrap;margin:0;font-weight:550}
+.inst-approved-page .step-copy{align-self:center}
+.inst-approved-page .step-copy p{font-size:15px;line-height:1.95}
+.inst-approved-page .step-copy .detail{font-size:13px;color:#788b92;border-top:1px solid #d1d9d8;padding-top:17px;margin-top:25px}
+.inst-approved-page .step .visual{display:flex;justify-content:center;min-height:350px;align-items:center}
+.inst-approved-page .step .visual>.image-button{width:auto;max-width:100%}
+.inst-approved-page .step img{display:block;max-height:460px;max-width:100%;width:auto;height:auto;border-radius:10px;box-shadow:0 18px 40px #16334e12}
+.inst-approved-page .image-button{cursor:zoom-in}
+.inst-approved-page .image-button:focus-visible{outline:3px solid #1665df;outline-offset:5px}
+.inst-management-page .mobile-comparison figure:last-child .screen-bottom{height:46px}
+@media(min-width:1600px){.inst-approved-page .step img{max-height:530px}}
+@media(max-width:1050px){.inst-approved-page .overview,.inst-approved-page .management-overview{grid-template-columns:minmax(0,2fr) minmax(220px,1fr);gap:30px}.inst-approved-page .note{padding:16px 0}.inst-approved-page .note p{font-size:12px}.inst-approved-page .dynamic{gap:30px}.inst-approved-page .dimension-pin{font-size:10px;padding:4px 6px}.inst-approved-page .reminder-layout{gap:30px}.inst-approved-page .reminder-copy .note h3{font-size:19px}.inst-approved-page .mobile-comparison{gap:5%}.inst-approved-page .mobile-window{border-width:7px}.inst-approved-page .step-heading>.small{width:120px}.inst-approved-page .step{gap:25px 5%}}
+@media(max-width:700px){.inst-approved-page{padding:60px 6%}.inst-approved-page .intro{display:block}.inst-approved-page .intro>p{width:auto;margin-top:24px}.inst-approved-page .intro br{display:none}.inst-approved-page .inst-opening-title{font-size:31px;letter-spacing:-.8px}.inst-approved-page .overview,.inst-approved-page .management-overview,.inst-approved-page .dynamic,.inst-approved-page .reminder-layout,.inst-approved-page .icon-section{grid-template-columns:1fr;gap:28px}.inst-approved-page .overview aside,.inst-approved-page .management-overview aside{display:grid;grid-template-columns:1fr;gap:0}.inst-approved-page .note p{font-size:14px}.inst-approved-page .chapter{margin-top:50px;padding-top:28px}.inst-approved-page .chapter h2{font-size:26px;letter-spacing:-.7px}.inst-approved-page .follow h3 br{display:none}.inst-approved-page .follow h3{margin:10px 0}.inst-approved-page .perspectives{gap:25px;grid-template-columns:1fr}.inst-approved-page .perspectives h3{font-size:21px}.inst-approved-page .icon-section{padding:25px 0}.inst-approved-page .icon-section h3{font-size:23px}.inst-approved-page .icon-section h3 br{display:none}.inst-approved-page .reminder-copy{padding-top:0}.inst-approved-page .mobile-comparison{grid-template-columns:repeat(3,250px);gap:35px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 12px 25px;max-width:100%}.inst-approved-page .mobile-comparison figure{scroll-snap-align:start}.inst-approved-page .mobile-window{border-radius:35px}.inst-approved-page .mobile-heading strong{font-size:18px}.inst-approved-page .mobile-comparison figcaption{font-size:13px}.inst-approved-page .step{grid-template-columns:1fr;gap:24px;padding-top:20px}.inst-approved-page .step-heading{display:block}.inst-approved-page .step .step-heading h3{font-size:23px;white-space:normal;margin-top:10px}.inst-approved-page .step .visual{min-height:0}.inst-approved-page .step-copy .detail{margin-top:15px;padding-top:12px}.inst-approved-page .step img{max-height:500px}.inst-approved-page .dimension-pin{font-size:9px;padding:3px 5px}.inst-approved-page .crop{border-radius:8px}.inst-approved-page .caption{font-size:10px}}
+
+/* List-management steps use the same numbered tabs as enterprise planning. */
+.inst-approved-page .inst-list-tabs{margin:34px 0 0}.inst-approved-page .inst-list-tabs button{cursor:pointer}.inst-approved-page .inst-list-tabs strong{font-size:clamp(18px,1.7vw,26px)}.inst-approved-page .inst-list-tabs small{font-size:12px;line-height:1.8}.inst-approved-page .inst-list-panel{margin-top:0;min-height:610px}.inst-approved-page .inst-list-panel[hidden]{display:none}.inst-approved-page .inst-list-panels{min-height:610px}
+@media(max-width:700px){.inst-approved-page .inst-list-tabs button{padding:16px 9px}.inst-approved-page .inst-list-tabs button>span{display:inline-block;font-size:10px;margin:0 0 6px}.inst-approved-page .inst-list-tabs strong{display:block;font-size:17px}.inst-approved-page .inst-list-tabs small{font-size:10px;margin:8px 0 0}.inst-approved-page .inst-list-panel,.inst-approved-page .inst-list-panels{min-height:0}.inst-approved-page .inst-list-panel{padding-top:25px}}
+/* Mobile management: one divider, equal columns and smaller centered devices. */
+.inst-management-page .inst-list-panel{border-bottom:0}
+#institution-mobile-management .mobile-comparison{max-width:none;width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:5%;padding:8px 0 20px;align-items:start}
+#institution-mobile-management .mobile-comparison figure{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;align-content:start}
+#institution-mobile-management .mobile-heading{width:min(100%,290px);min-height:52px;margin-bottom:24px;align-items:center}
+#institution-mobile-management .mobile-heading strong{font-size:18px}
+#institution-mobile-management .mobile-window{width:78%;max-width:290px;border-radius:36px}
+#institution-mobile-management figcaption{width:78%;max-width:290px;margin-top:28px;font-size:13px}
+@media(max-width:1050px) and (min-width:701px){#institution-mobile-management .mobile-window{border-width:6px;border-radius:29px}#institution-mobile-management .mobile-window:before{top:9px;height:17px}#institution-mobile-management .mobile-heading{width:90%}#institution-mobile-management .mobile-heading strong{font-size:16px}}
+@media(max-width:700px){#institution-mobile-management .mobile-comparison{grid-template-columns:repeat(3,225px);gap:32px;padding:8px 12px 25px}#institution-mobile-management .mobile-window,#institution-mobile-management figcaption{width:100%;max-width:225px}#institution-mobile-management .mobile-heading{width:100%}#institution-mobile-management .mobile-window{border-width:7px;border-radius:32px}}
+
+/* Use the dedicated high-resolution dynamic export without enlarging a workbench crop. */
+.inst-approved-page .crop img{width:100%;max-width:100%;left:0;top:0;height:auto}.inst-approved-page .dim-company{top:24.6%}.inst-approved-page .dim-project{top:66%}
+
+/* Keep both reading dimensions and follow-up notes next to the same screenshot. */
+.inst-approved-page .inst-dynamic-notes{align-self:start;padding-top:12px}.inst-approved-page .inst-dynamic-notes .note{padding:22px 0}.inst-approved-page .inst-dynamic-notes .note h3{font-size:clamp(19px,1.65vw,24px);margin:12px 0;line-height:1.5}.inst-approved-page .inst-dynamic-notes .note p{font-size:14px}
+/* Dedicated reminder image and scrollable dynamic screenshot. */
+.inst-approved-page .reminder-shot img{width:100%;max-width:100%;left:0;top:0;height:auto}
+.inst-approved-page .inst-scroll-shot{overflow-x:hidden;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#aabcc9 transparent;overscroll-behavior-y:contain;scroll-behavior:smooth}
+.inst-approved-page .inst-scroll-shot>.image-button{height:auto;border-radius:0;position:relative;min-height:100%}
+.inst-approved-page .inst-scroll-shot img{position:static;display:block;width:100%;max-width:100%;height:auto}
+.inst-approved-page .inst-scroll-shot .dimension-pin{position:absolute}
+.inst-approved-page .inst-scroll-shot:focus-visible{outline:3px solid #1665df;outline-offset:5px}
+
+/* Approved left-column steps combine navigation with the active explanation. */
+.inst-approved-page .inst-list-layout{display:grid;grid-template-columns:minmax(260px,30%) minmax(0,1fr);gap:7%;align-items:start;margin-top:36px}
+.inst-approved-page .inst-list-tabs{display:flex;flex-direction:column;margin:0;border-bottom:0}
+.inst-approved-page .inst-list-tabs button{padding:25px 24px;border:0;border-top:1px solid #cbd5d5;border-bottom:0;text-align:left;background:transparent}
+.inst-approved-page .inst-list-tabs button+button{border-left:0}
+.inst-approved-page .inst-list-tabs strong{font-size:25px;line-height:1.5}.inst-approved-page .inst-list-tabs button>span{font-size:13px;margin-right:16px}
+.inst-approved-page .inst-list-tabs button[aria-selected=true]{border-top:2px solid #1760e8;padding-top:24px;background:#edf3fd;color:#1760e8}
+.inst-approved-page .inst-list-tabs .inst-list-description{display:none;font-size:15px;line-height:1.95;color:#526d7d;margin:20px 0 0 33px}
+.inst-approved-page .inst-list-tabs button[aria-selected=true] .inst-list-description{display:block}
+.inst-approved-page .inst-list-panel{display:block;min-height:650px;padding:0;border:0;margin:0}
+.inst-approved-page .inst-list-panels{min-height:650px;min-width:0}
+.inst-approved-page .inst-list-panel .visual{min-height:650px;align-items:flex-start;padding-top:0}
+.inst-approved-page .inst-list-panel img{max-height:650px;max-width:100%;height:auto;width:auto}
+.inst-approved-page .inst-list-panel[hidden]{display:none}
+@media(max-width:1050px){.inst-approved-page .inst-list-layout{gap:5%;grid-template-columns:minmax(235px,32%) minmax(0,1fr)}.inst-approved-page .inst-list-tabs strong{font-size:22px}.inst-approved-page .inst-list-tabs button{padding:23px 16px}.inst-approved-page .inst-list-tabs button[aria-selected=true]{padding-top:22px}.inst-approved-page .inst-list-tabs .inst-list-description{font-size:13px;margin-left:29px}}
+@media(max-width:700px){.inst-approved-page .inst-list-layout{grid-template-columns:1fr;gap:30px}.inst-approved-page .inst-list-tabs strong{display:inline;font-size:21px}.inst-approved-page .inst-list-tabs button>span{display:inline;margin-right:14px}.inst-approved-page .inst-list-tabs button{padding:18px}.inst-approved-page .inst-list-tabs button[aria-selected=true]{padding-top:17px}.inst-approved-page .inst-list-tabs .inst-list-description{font-size:14px;margin-top:12px}.inst-approved-page .inst-list-panel,.inst-approved-page .inst-list-panels,.inst-approved-page .inst-list-panel .visual{min-height:0}.inst-approved-page .inst-list-panel img{max-height:550px}}
+/* Preserve the dedicated reminder export through its bottom confirmation row. */
+.inst-approved-page .reminder-shot{aspect-ratio:auto;height:auto}
+.inst-approved-page .reminder-shot>.image-button{height:auto}
+.inst-approved-page .reminder-shot img{position:static;display:block;width:100%;max-width:100%;height:auto}
+
+/* Keep the management overview and its design rationale in one compact reading area. */
+#institution-task>.intro{display:block;margin-bottom:30px}
+#institution-task>.intro .inst-opening-title{font-size:clamp(30px,3vw,44px);line-height:1.35;letter-spacing:-1px}
+#institution-task>.intro>p{width:auto;margin-top:14px;max-width:640px}
+#institution-task>.management-overview{align-items:start}
+#institution-task .inst-management-figure{margin:0;min-width:0}
+#institution-task .inst-management-preview{aspect-ratio:16/10;overflow-y:auto;border-radius:10px;scrollbar-width:thin;scrollbar-color:#a5b4b9 #edf0f3;box-shadow:0 18px 40px #16334e12}
+#institution-task .inst-management-preview img{border-radius:0;box-shadow:none}
+#institution-task .inst-management-figure figcaption{font-size:11px;line-height:1.8;color:#829196;margin-top:10px}
+#institution-task .management-overview aside{align-self:start}
+#institution-task .management-overview .note{padding-top:20px}
+@media(max-width:700px){
+  #institution-task>.intro .inst-opening-title{font-size:30px}
+  #institution-task .inst-management-preview{aspect-ratio:4/3}
+  #institution-task .management-overview{gap:22px}
+  #institution-task .management-overview .note{padding-top:16px}
+}
+
+/* Relate the existing list workflow to park-customer research without implying a measured result. */
+#institution-task .inst-management-evidence{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:6%;padding:22px 0 25px;margin:0 0 30px;border-top:1px solid #d1d9d8;border-bottom:1px solid #d1d9d8}
+#institution-task .inst-management-evidence>div{min-width:0}
+#institution-task .inst-management-evidence blockquote{font-size:clamp(17px,1.5vw,22px);font-weight:550;line-height:1.65;color:#233d4e;margin:12px 0 10px}
+#institution-task .inst-management-source{font-size:11px;line-height:1.8;color:#829196;margin:0}
+#institution-task .inst-management-reason>p{font-size:14px;line-height:1.9;color:#536e80;margin:12px 0 0;max-width:580px}
+@media(max-width:700px){
+  #institution-task .inst-management-evidence{grid-template-columns:1fr;gap:22px;padding:20px 0;margin-bottom:25px}
+  #institution-task .inst-management-evidence blockquote{font-size:18px}
+  #institution-task .inst-management-reason>p{font-size:13px}
+}
+
+#institution-list-workflow .inst-list-title-break{display:none}
+@media(max-width:700px){#institution-list-workflow .inst-list-title-break{display:initial}}
+
+/* Match the enterprise chapter's note hierarchy while preserving institution layouts. */
+#institution-workbench .note h3,#institution-task .note h3{font-size:18px;line-height:1.6;font-weight:550}
+#institution-workbench .note p,#institution-task .note p{font-size:13px;line-height:1.9}
+@media(max-width:700px){
+  #institution-workbench .note h3,#institution-task .note h3{font-size:16px}
+  #institution-task>.intro .inst-opening-title br{display:initial}
+}
+
+/* Keep supporting icon examples below the main task hierarchy. */
+#institution-events .icon-section{grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:32px;margin:28px 0 0;padding:22px 0}
+#institution-events .icon-section h3{font-size:18px;line-height:1.6;margin:10px 0}
+#institution-events .icon-section p{font-size:13px;line-height:1.9;max-width:480px}
+#institution-events .icon-section img{box-shadow:none}
+.inst-approved-page .inst-mobile-swipe{display:none}
+@media(max-width:700px){
+ .inst-approved-page .inst-mobile-swipe{display:block;font-size:11px;line-height:1.8;color:#718da5;margin:20px 0 0}
+ .inst-approved-page .inst-mobile-swipe+.mobile-comparison{margin-top:14px}
+ #institution-events .icon-section{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+ #institution-events .icon-section h3{font-size:16px}
+ #institution-events .icon-section p{font-size:12px}
+}

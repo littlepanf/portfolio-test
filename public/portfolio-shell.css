@@ -1,0 +1,39 @@
+/* Case navigation scrolls naturally; only previous/next projects remain. */
+body.portfolio-integrated{--pf-height:0px;margin:0}
+body.portfolio-integrated>.nav,body.portfolio-integrated>.gallery-nav,body.portfolio-integrated>.personal-nav,body.portfolio-integrated .cend-nav,body.portfolio-integrated .case-nav{position:relative!important;top:auto!important}
+html:has(body.portfolio-integrated){scroll-padding-top:24px!important}
+.portfolio-integrated .pf-end{box-sizing:border-box;font-family:"PingFang SC","Microsoft YaHei",sans-serif;color:#1b2928;letter-spacing:0;font-weight:400;line-height:1.5;text-align:left;background:#eef0e9;border-top:1px solid #d5dcd2;padding:30px 5.375% 38px;position:relative}
+.portfolio-integrated .pf-route{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.portfolio-integrated .pf-route a{padding:18px 0;display:flex;align-items:center;gap:22px;color:inherit;text-decoration:none;white-space:nowrap}
+.portfolio-integrated .pf-route small{display:block;font-size:11px;color:#7b8680;margin-bottom:8px}
+.portfolio-integrated .pf-route strong{font-size:clamp(22px,2.4vw,38px);font-weight:550;letter-spacing:-1px}
+.portfolio-integrated .pf-route a>span{font-size:30px;font-weight:300}
+.portfolio-integrated .pf-route .pf-next{justify-content:flex-start;flex-direction:row-reverse;text-align:right}
+.portfolio-integrated .pf-route a:hover{color:#245bec}
+.portfolio-integrated .pf-route a:focus-visible{outline:2px solid #245bec;outline-offset:3px}
+@media(max-width:760px){.portfolio-integrated .pf-route{gap:20px}.portfolio-integrated .pf-route strong{font-size:21px}.portfolio-integrated .pf-route a{gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+
+/* A quiet route back to the homepage project list. */
+.portfolio-integrated .pf-route{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}
+.portfolio-integrated .pf-route .pf-all{font-size:12px;font-weight:400;letter-spacing:.5px;color:#748070;justify-content:center;padding:16px 12px;white-space:nowrap}
+.portfolio-integrated .pf-route .pf-all:hover{color:#245bec}
+@media(max-width:600px){.portfolio-integrated .pf-route{gap:12px}.portfolio-integrated .pf-route .pf-all{font-size:10px;padding:12px 0}.portfolio-integrated .pf-route strong{font-size:17px;letter-spacing:0}.portfolio-integrated .pf-route small{font-size:10px}.portfolio-integrated .pf-route a>span{font-size:22px}.portfolio-integrated .pf-route a{gap:7px}}
+
+/* Shared return action within each existing page header. */
+.pf-heading-label{display:flex;align-items:center;gap:22px;min-width:0;flex-wrap:wrap}
+.pf-heading-label>.pf-back{display:inline-flex;align-items:center;gap:7px;flex-shrink:0;padding:6px 0;color:inherit;text-decoration:none;font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:12px;font-weight:400;letter-spacing:0;line-height:1.5;white-space:nowrap;opacity:.75;transition:opacity .18s,color .18s}
+.pf-heading-label>.pf-back:hover{opacity:1;color:#245bec}
+.pf-heading-label>.pf-back:focus-visible{opacity:1;outline:2px solid currentColor;outline-offset:5px}
+.pf-heading-label>.pf-back>span{font-size:16px;line-height:1}
+@media(max-width:760px){.pf-heading-label{gap:10px}.pf-heading-label>.pf-back{font-size:11px;gap:5px}}
+.personal-nav>.pf-heading-label{gap:22px}
+.personal-nav>.pf-heading-label>a:last-child{font-size:16px;letter-spacing:1px;color:#343d3a;text-decoration:none}
+@media(max-width:760px){.personal-nav>.pf-heading-label{gap:10px}.personal-nav>.pf-heading-label>a:last-child{font-size:14px}}
+
+/* Longer project titles wrap within the existing previous/next layout. */
+.portfolio-integrated .pf-route .pf-fund-route{white-space:normal;min-width:0}
+.portfolio-integrated .pf-route .pf-fund-route>div{min-width:0}
+.portfolio-integrated .pf-route .pf-fund-route>span{flex-shrink:0}
+.portfolio-integrated .pf-route .pf-fund-route strong{display:block;font-size:clamp(20px,2.1vw,32px);line-height:1.45;overflow-wrap:anywhere}
+@media(max-width:600px){.portfolio-integrated .pf-route .pf-fund-route strong{font-size:16px}}

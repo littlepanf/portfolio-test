@@ -1,0 +1,17 @@
+/* Scrollbars describe real overflow; scrolling continues into the page at either edge. */
+.portfolio-integrated .pf-screenshot-scroll{overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:auto;scroll-behavior:auto;scrollbar-width:thin;scrollbar-color:#a5b4b9 transparent;touch-action:auto}
+.pf-screenshot-scroll:focus-visible{outline:2px solid #3879ff;outline-offset:4px}
+.pf-screenshot-scroll>.image-button{min-height:0}
+.portfolio-integrated .pf-screenshot-scroll::-webkit-scrollbar{display:block;width:6px;height:6px}
+.pf-screenshot-scroll::-webkit-scrollbar-thumb{background:#a5b4b9;border:1px solid transparent;border-radius:4px;background-clip:padding-box}
+.pf-screenshot-scroll::-webkit-scrollbar-track{background:transparent}
+#enterprise .pf-entry-scroll{aspect-ratio:3024/755;border:1px solid #c6d3df;border-radius:12px;box-shadow:0 18px 35px #183e5b0d;min-width:0}
+#enterprise .pf-entry-scroll>.ep-entry-image{border:0;border-radius:0;box-shadow:none;overflow:visible}
+#enterprise .pf-entry-scroll .ep-entry-image img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+.inst-dual-pc>.pf-workbench-scroll{height:var(--paired-desktop-image-height);min-height:0}
+.inst-dual-pc .pf-workbench-scroll img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+.inst-approved-page .mobile-window>.pf-phone-scroll{position:absolute;inset:0;padding-bottom:var(--screenshot-safe-bottom,27px)}
+.inst-approved-page .mobile-window .pf-phone-scroll>.image-button{height:auto;border-radius:0}
+.inst-approved-page .mobile-window .pf-phone-scroll img{position:static;left:auto;top:auto;width:100%;height:auto;max-height:none}
+.cend-main .preview iframe{pointer-events:auto}
+@media(max-width:700px){#enterprise .pf-entry-scroll{aspect-ratio:3024/1000}}

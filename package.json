@@ -1,7 +1,7 @@
 {
-  "name": "portfolio-hosting-test",
-  "private": true,
+  "name": "pan-fang-portfolio",
   "version": "1.0.0",
+  "private": true,
   "scripts": {
     "build": "node build.mjs"
   }

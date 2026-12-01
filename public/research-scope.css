@@ -1,0 +1,4 @@
+/* Separate the source record, its context and the current screen's design. */
+#enterprise-check .research-scope,#institution-task .research-scope{font-size:11px;line-height:1.9;color:#657d8d;margin:8px 0 0;max-width:580px}
+#enterprise-check .ep-check-intro{font-size:14px;line-height:1.9;color:#536e80;margin:0 0 26px;max-width:900px}
+@media(max-width:700px){#enterprise-check .ep-check-intro{font-size:13px;margin-bottom:22px}}
