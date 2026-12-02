@@ -89,3 +89,11 @@ html{scroll-behavior:smooth}body{background:#f5f4ef}.hero-wrap{position:relative
  .hero-wrap .d>.foot,.hero-wrap .d>.foot .contact-email,.hero-wrap .d>.foot .contact-email>a,.hero-wrap .d>.foot .copy-email{font-size:14px!important}
  .works-heading p,.number,.directory-footer{font-size:12px}
 }
+
+/* A quiet viewing recommendation beside the route into the portfolio. */
+.hero-wrap .d .browse-note{position:absolute;left:85px;top:655px;margin:0;font-size:max(14px,calc(12px / var(--s,1)));font-weight:400;line-height:1.7;letter-spacing:.2px;color:#79877b}
+@media(max-width:650px){
+ .hero-wrap .d .bio{top:574px}
+ .hero-wrap .d .cta{top:635px}
+ .hero-wrap .d .browse-note{left:6%;right:6%;top:676px;font-size:12px;line-height:1.65}
+}
