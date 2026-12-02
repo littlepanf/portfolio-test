@@ -46,12 +46,14 @@ function prepareImages(html, page) {
     tag = setAttribute(tag, 'srcset', set);
     tag = setAttribute(tag, 'sizes', sizes);
     tag = setAttribute(tag, 'src', '/' + fallback(item).path);
-    if (!attribute(tag, 'width')) tag = setAttribute(tag, 'width', item.width);
-    if (!attribute(tag, 'height')) tag = setAttribute(tag, 'height', item.height);
+    // Preserve authored CSS sizing. Injecting a height attribute turns a
+    // width-only responsive image into a fixed-height, stretched image.
+    const reserveRatio = !attribute(tag, 'width') || !attribute(tag, 'height');
     tag = setAttribute(tag, 'decoding', 'async');
     tag = setAttribute(tag, 'data-pf-preview', '');
     const style = attribute(tag, 'style') || '';
-    tag = setAttribute(tag, 'style', style + (style && !style.endsWith(';') ? ';' : '') + '--pf-preview:url(' + item.placeholder + ')');
+    tag = setAttribute(tag, 'style', style + (style && !style.endsWith(';') ? ';' : '') + '--pf-preview:url(' + item.placeholder + ')' +
+      (reserveRatio ? ';aspect-ratio:auto ' + item.width + ' / ' + item.height : ''));
     if (page === 'index.html') {
       tag = setAttribute(tag, 'loading', 'eager');
       tag = setAttribute(tag, 'fetchpriority', index === 0 ? 'high' : 'low');
